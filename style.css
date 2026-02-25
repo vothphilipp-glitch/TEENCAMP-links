@@ -1,0 +1,46 @@
+body {
+    background-color: #4B5320;
+    color: #E6C27A;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin-top: 10px;
+	font-size: 19px;
+    font-weight: bold;
+	margin: 0;
+	padding: 20px;
+}
+
+/*
+button {
+    padding: 10px 20px;
+    font-size: 16px;
+    background-color: #00bfff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #009acd;
+	margin-top: 80px;
+}
+*/
+.block {
+	margin-bottom: 50px;
+}
+
+a {
+    color: #3b2f1e;
+    text-decoration: none;   /* entfernt Unterstreichung */
+}
+
+a:hover {
+    color: black;          /* Schwarz beim Drüberfahren */
+}
+
+.logo {
+    width: min(320px, 80vw);   /* passt sich dem Handy an */
+    height: auto;
+    margin: 10px auto 40px auto;
+    display: block;
+}
